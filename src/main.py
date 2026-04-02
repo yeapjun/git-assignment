@@ -17,7 +17,7 @@ def login():
     return True
 
 def main():
-    print("=== 메인 메뉴 ===")
+    print("=== 프로그램 메뉴 ===")
     print("1. 로그인")
     print("2. 회원가입")
     print("3. 종료")
