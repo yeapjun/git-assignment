@@ -19,7 +19,7 @@ def login():
 def main():
     print("=== 프로그램 메뉴 ===")
     print("1. 로그인")
-    print("2. 회원가입")
+    print("2. 회원가입") 
     print("3. 종료")
 
     choice = input("선택 (1-3): ")
@@ -27,7 +27,7 @@ def main():
     if choice == "1":
         login()
     elif choice == "2":
-        from utils import signup
+        from sub import signup
         signup(users)
     elif choice == "3":
         print("프로그램을 종료합니다.")
